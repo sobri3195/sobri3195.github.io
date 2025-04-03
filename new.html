@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Article - Pegasus Hacker</title>
+    <meta name="description" content="Create a new article on Pegasus Hacker.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <!-- Terminal Animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add terminal cursor to headings
+            const headings = document.querySelectorAll('h1, h2, h3');
+            headings.forEach(heading => {
+                const cursor = document.createElement('span');
+                cursor.className = 'terminal-cursor';
+                heading.appendChild(cursor);
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="terminal-overlay"></div>
+    
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="Pegasus Hacker Logo" height="40">
+                </a>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="author.html" class="nav-link">AUTHOR</a>
+                    <a href="new.html" class="nav-link active">NEW ARTICLE</a>
+                </div>
+                <div class="nav-controls">
+                    <button class="ui-control" id="theme-toggle" title="Toggle Theme">🌙</button>
+                    <button class="ui-control" id="terminal-toggle" title="Toggle Terminal Mode">💻</button>
+                    <button class="ui-control" id="language-toggle" title="Toggle Language">🇺🇸</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="form-container">
+            <h1>CREATE NEW ARTICLE</h1>
+            <div class="terminal-status">
+                <span class="status-item">MODE: <span class="status-value">EDIT</span></span>
+                <span class="status-item">USER: <span class="status-value">ADMIN</span></span>
+                <span class="status-item">STATUS: <span class="status-value">READY</span></span>
+            </div>
+            
+            <form id="article-form">
+                <div class="form-group">
+                    <label for="title">TITLE</label>
+                    <input type="text" id="title" name="title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="content">CONTENT</label>
+                    <textarea id="content" name="content" rows="10" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="summary">SUMMARY</label>
+                    <textarea id="summary" name="summary" rows="3" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="tags">TAGS (COMMA-SEPARATED)</label>
+                    <input type="text" id="tags" name="tags" placeholder="SECURITY, HACKING, WEB">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">CATEGORY</label>
+                    <select id="category" name="category" required>
+                        <option value="">SELECT A CATEGORY</option>
+                        <option value="Web Security">WEB SECURITY</option>
+                        <option value="Network Security">NETWORK SECURITY</option>
+                        <option value="Malware Analysis">MALWARE ANALYSIS</option>
+                        <option value="Cryptography">CRYPTOGRAPHY</option>
+                        <option value="Social Engineering">SOCIAL ENGINEERING</option>
+                        <option value="Forensics">FORENSICS</option>
+                        <option value="Mobile Security">MOBILE SECURITY</option>
+                        <option value="IoT Security">IOT SECURITY</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="featuredImage">FEATURED IMAGE URL</label>
+                    <input type="url" id="featuredImage" name="featuredImage" placeholder="HTTPS://EXAMPLE.COM/IMAGE.JPG">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">PASSWORD PROTECTION (OPTIONAL)</label>
+                    <input type="password" id="password" name="password" placeholder="LEAVE EMPTY FOR PUBLIC ACCESS">
+                </div>
+
+                <div class="form-group">
+                    <label for="publishDate">PUBLISH DATE</label>
+                    <input type="date" id="publishDate" name="publishDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="language">LANGUAGE</label>
+                    <select id="language" name="language" required>
+                        <option value="en">ENGLISH</option>
+                        <option value="id">INDONESIAN</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" id="isDraft" name="isDraft">
+                        SAVE AS DRAFT
+                    </label>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn">CREATE ARTICLE</button>
+                    <a href="index.html" class="btn">CANCEL</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="container">
+        <div class="footer-content">
+            <p>&copy; 2024 PEGASUS HACKER. ALL RIGHTS RESERVED.</p>
+            <div class="footer-links">
+                <a href="#">TERMS</a> | 
+                <a href="#">PRIVACY</a> | 
+                <a href="#">CONTACT</a>
+            </div>
+        </div>
+        <div class="terminal-footer">
+            <span class="terminal-prompt">root@pegasus-hacker:~$</span>
+            <span class="terminal-cursor"></span>
+        </div>
+    </footer>
+
+    <script src="scripts/crud.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html> 

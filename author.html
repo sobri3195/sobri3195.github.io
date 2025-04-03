@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author - Dr. Muhammad Sobri Maulana | Pegasus Hacker</title>
+    <meta name="description" content="Learn about Dr. Muhammad Sobri Maulana, a medical doctor with expertise in technology and cybersecurity.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <!-- Terminal Animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add terminal cursor to headings
+            const headings = document.querySelectorAll('h1, h2, h3');
+            headings.forEach(heading => {
+                const cursor = document.createElement('span');
+                cursor.className = 'terminal-cursor';
+                heading.appendChild(cursor);
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="terminal-overlay"></div>
+    
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="Pegasus Hacker Logo" height="40">
+                </a>
+                <div class="nav-controls">
+                    <button class="ui-control" id="theme-toggle" title="Toggle Theme">🌙</button>
+                    <button class="ui-control" id="terminal-toggle" title="Toggle Terminal Mode">💻</button>
+                    <button class="ui-control" id="language-toggle" title="Toggle Language">🇺🇸</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="author-profile">
+            <h1>AUTHOR PROFILE</h1>
+            <div class="terminal-status">
+                <span class="status-item">NAME: <span class="status-value">DR. MUHAMMAD SOBRI MAULANA</span></span>
+                <span class="status-item">ROLE: <span class="status-value">MEDICAL DOCTOR & TECH ENTHUSIAST</span></span>
+                <span class="status-item">LOCATION: <span class="status-value">INDONESIA</span></span>
+            </div>
+            
+            <div class="author-image">
+                <img src="https://source.unsplash.com/random/400x400/?doctor,technology" alt="Dr. Muhammad Sobri Maulana" class="profile-img">
+            </div>
+            
+            <div class="author-bio">
+                <h2>BIOGRAPHY</h2>
+                <p>Dr. Muhammad Sobri Maulana is a medical doctor from Indonesia with a diverse background in medicine, technology, and entrepreneurship. He graduated from the Faculty of Medicine at Universitas Indonesia (FKUI).</p>
+                
+                <h2>MEDICAL EXPERTISE</h2>
+                <p>In the medical field, Dr. Maulana has contributed to various research publications. His work includes studies on the effectiveness of knee braces in treating knee osteoarthritis and the use of WhatsApp bots in community service programs.</p>
+                
+                <h2>TECHNOLOGY & PROGRAMMING</h2>
+                <p>Beyond his medical endeavors, Dr. Maulana has a strong interest in technology and programming. He is proficient in multiple programming languages and frameworks, and has developed several projects related to cybersecurity and medical technology.</p>
+                
+                <h2>ENTREPRENEURSHIP</h2>
+                <p>Dr. Maulana is also involved in entrepreneurship. He serves as the CEO of Lactabank, a company based in Ternate.</p>
+                
+                <h2>PUBLICATIONS & WRITING</h2>
+                <p>For more insights into his thoughts and work, Dr. Maulana shares articles and posts on his Medium blog.</p>
+            </div>
+            
+            <div class="author-social">
+                <h2>CONNECT WITH AUTHOR</h2>
+                <div class="social-links">
+                    <a href="https://medium.com/@muhammadsobrimaulana" target="_blank" class="social-link">
+                        <span class="social-icon">📝</span> Medium
+                    </a>
+                    <a href="https://www.linkedin.com/in/muhammad-sobri-maulana" target="_blank" class="social-link">
+                        <span class="social-icon">💼</span> LinkedIn
+                    </a>
+                    <a href="https://www.researchgate.net/profile/Muhammad-Sobri-Maulana" target="_blank" class="social-link">
+                        <span class="social-icon">🔬</span> ResearchGate
+                    </a>
+                    <a href="https://github.com/sobri3195" target="_blank" class="social-link">
+                        <span class="social-icon">💻</span> GitHub
+                    </a>
+                    <a href="https://lynk.id/muhsobrimaulana" target="_blank" class="social-link">
+                        <span class="social-icon">☕</span> Donate
+                    </a>
+                </div>
+            </div>
+            
+            <div class="author-articles">
+                <h2>ARTICLES BY AUTHOR</h2>
+                <div id="author-articles-grid" class="article-grid">
+                    <!-- Articles will be loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="container">
+        <div class="footer-content">
+            <p>&copy; 2024 PEGASUS HACKER. ALL RIGHTS RESERVED.</p>
+            <div class="footer-links">
+                <a href="#">TERMS</a> | 
+                <a href="#">PRIVACY</a> | 
+                <a href="#">CONTACT</a>
+            </div>
+        </div>
+        <div class="terminal-footer">
+            <span class="terminal-prompt">root@pegasus-hacker:~$</span>
+            <span class="terminal-cursor"></span>
+        </div>
+    </footer>
+
+    <script src="scripts/crud.js"></script>
+    <script src="scripts/main.js"></script>
+    <script>
+        // Load author's articles
+        document.addEventListener('DOMContentLoaded', function() {
+            const articlesGrid = document.getElementById('author-articles-grid');
+            const articles = getAllArticles().filter(article => 
+                article.author === 'Dr. Muhammad Sobri Maulana'
+            );
+            
+            if (articles.length === 0) {
+                articlesGrid.innerHTML = '<p class="no-articles">No articles found by this author.</p>';
+                return;
+            }
+            
+            articles.forEach(article => {
+                const articleCard = document.createElement('div');
+                articleCard.className = 'article-card';
+                articleCard.innerHTML = `
+                    <div class="article-image">
+                        <img src="${article.featuredImage}" alt="${article.title}">
+                    </div>
+                    <div class="article-content">
+                        <h3>${article.title}</h3>
+                        <p>${article.summary}</p>
+                        <div class="article-meta">
+                            <span class="article-date">${new Date(article.date).toLocaleDateString()}</span>
+                            <span class="article-category">${article.category}</span>
+                        </div>
+                        <div class="article-tags">
+                            ${article.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
+                        </div>
+                        <a href="article.html?id=${article.id}" class="btn">READ MORE</a>
+                    </div>
+                `;
+                articlesGrid.appendChild(articleCard);
+            });
+        });
+    </script>
+</body>
+</html> 

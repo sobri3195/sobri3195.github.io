@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pegasus Hacker - Advanced Security Research</title>
+    <meta name="description" content="Explore advanced security research, hacking techniques, and cybersecurity insights on Pegasus Hacker.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-YOUR_PUBLISHER_ID" crossorigin="anonymous"></script>
+    <!-- Terminal Animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add terminal cursor to headings
+            const headings = document.querySelectorAll('h1, h2, h3');
+            headings.forEach(heading => {
+                const cursor = document.createElement('span');
+                cursor.className = 'terminal-cursor';
+                heading.appendChild(cursor);
+            });
+            
+            // Add typing effect to main heading
+            const mainHeading = document.querySelector('.main-heading');
+            if (mainHeading) {
+                const text = mainHeading.textContent;
+                mainHeading.textContent = '';
+                let i = 0;
+                const typeWriter = () => {
+                    if (i < text.length) {
+                        mainHeading.textContent += text.charAt(i);
+                        i++;
+                        setTimeout(typeWriter, 100);
+                    } else {
+                        const cursor = document.createElement('span');
+                        cursor.className = 'terminal-cursor';
+                        mainHeading.appendChild(cursor);
+                    }
+                };
+                typeWriter();
+            }
+        });
+    </script>
+</head>
+<body>
+    <div class="terminal-overlay"></div>
+    
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="Pegasus Hacker Logo" height="40">
+                </a>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link active">HOME</a>
+                    <a href="author.html" class="nav-link">AUTHOR</a>
+                    <a href="new.html" class="btn" style="display: none;" id="admin-link">NEW ARTICLE</a>
+                </div>
+                <div class="nav-controls">
+                    <button class="ui-control" id="theme-toggle" title="Toggle Theme">🌙</button>
+                    <button class="ui-control" id="terminal-toggle" title="Toggle Terminal Mode">💻</button>
+                    <button class="ui-control" id="language-toggle" title="Toggle Language">🇺🇸</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="site-header">
+            <h1 class="main-heading">PEGASUS HACKER | Muhammad Sobri Maulana</h1>
+            <p class="site-description">ADVANCED SECURITY RESEARCH & HACKING TECHNIQUES</p>
+            <div class="terminal-status">
+                <span class="status-item">SYSTEM: <span class="status-value">ONLINE</span></span>
+                <span class="status-item">USERS: <span class="status-value">ACTIVE</span></span>
+                <span class="status-item">SECURITY: <span class="status-value">ENABLED</span></span>
+            </div>
+        </header>
+
+        <div class="search">
+            <input type="text" id="search-input" placeholder="SEARCH ARTICLES...">
+        </div>
+
+        <div class="filters">
+            <div class="filter-group">
+                <select id="tag-filter">
+                    <option value="">ALL TAGS</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <select id="category-filter">
+                    <option value="">ALL CATEGORIES</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <select id="language-filter">
+                    <option value="">ALL LANGUAGES</option>
+                    <option value="en">ENGLISH</option>
+                    <option value="id">INDONESIAN</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <select id="archive-filter">
+                    <option value="">ALL DATES</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="article-grid">
+            <!-- Articles will be dynamically inserted here -->
+        </div>
+
+        <!-- Google AdSense -->
+        <div class="ads-container">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-format="auto"
+                 data-ad-client="ca-pub-YOUR_PUBLISHER_ID"
+                 data-ad-slot="YOUR_AD_SLOT"></ins>
+        </div>
+    </main>
+
+    <footer class="container">
+        <div class="footer-content">
+            <p>&copy; 2025 PEGASUS HACKER aka Muhammad Sobri Maulana. ALL RIGHTS RESERVED.</p>
+            <div class="footer-links">
+                <a href="#">TERMS</a> | 
+                <a href="#">PRIVACY</a> | 
+                <a href="#">CONTACT</a>
+            </div>
+        </div>
+        <div class="terminal-footer">
+            <span class="terminal-prompt">root@pegasus-hacker:~$</span>
+            <span class="terminal-cursor"></span>
+        </div>
+    </footer>
+
+    <script src="scripts/crud.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html> 

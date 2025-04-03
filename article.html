@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - Pegasus Hacker</title>
+    <meta name="description" content="Read advanced security research and hacking techniques on Pegasus Hacker.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+    <!-- Google AdSense -->
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-YOUR_PUBLISHER_ID" crossorigin="anonymous"></script>
+    <!-- Terminal Animation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add terminal cursor to headings
+            const headings = document.querySelectorAll('h1, h2, h3');
+            headings.forEach(heading => {
+                const cursor = document.createElement('span');
+                cursor.className = 'terminal-cursor';
+                heading.appendChild(cursor);
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="terminal-overlay"></div>
+    
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-links">
+                <a href="index.html" class="logo">
+                    <img src="assets/logo.svg" alt="Pegasus Hacker Logo" height="40">
+                </a>
+                <div class="nav-menu">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="author.html" class="nav-link">AUTHOR</a>
+                    <a href="new.html" class="btn" style="display: none;" id="admin-link">NEW ARTICLE</a>
+                </div>
+                <div class="nav-controls">
+                    <button class="ui-control" id="theme-toggle" title="Toggle Theme">🌙</button>
+                    <button class="ui-control" id="terminal-toggle" title="Toggle Terminal Mode">💻</button>
+                    <button class="ui-control" id="language-toggle" title="Toggle Language">🇺🇸</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="article-container">
+            <div id="article-content">
+                <!-- Article content will be dynamically inserted here -->
+            </div>
+
+            <div id="related-articles">
+                <!-- Related articles will be dynamically inserted here -->
+            </div>
+        </div>
+
+        <!-- Google AdSense -->
+        <div class="ads-container">
+            <ins class="adsbygoogle"
+                 style="display:block"
+                 data-ad-format="auto"
+                 data-ad-client="ca-pub-YOUR_PUBLISHER_ID"
+                 data-ad-slot="YOUR_AD_SLOT"></ins>
+        </div>
+    </main>
+
+    <footer class="container">
+        <div class="footer-content">
+            <p>&copy; 2024 PEGASUS HACKER. ALL RIGHTS RESERVED.</p>
+            <div class="footer-links">
+                <a href="#">TERMS</a> | 
+                <a href="#">PRIVACY</a> | 
+                <a href="#">CONTACT</a>
+            </div>
+        </div>
+        <div class="terminal-footer">
+            <span class="terminal-prompt">root@pegasus-hacker:~$</span>
+            <span class="terminal-cursor"></span>
+        </div>
+    </footer>
+
+    <script src="scripts/crud.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html> 
