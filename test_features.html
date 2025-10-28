@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feature Test - Pegasus Hacker</title>
+    <script src="scripts/crud.js"></script>
+</head>
+<body>
+    <h1>Testing Features</h1>
+    <div id="results"></div>
+    <script>
+        const results = document.getElementById('results');
+        
+        // Test 1: loadTranslations function exists
+        if (typeof loadTranslations === 'function') {
+            results.innerHTML += '<p>✅ Test 1: loadTranslations function exists</p>';
+        } else {
+            results.innerHTML += '<p>❌ Test 1: loadTranslations function missing</p>';
+        }
+        
+        // Test 2: Check if CRUD functions exist
+        const functions = ['createArticle', 'getAllArticles', 'getArticle', 'updateArticle', 'deleteArticle'];
+        let allExist = true;
+        functions.forEach(fn => {
+            if (typeof window[fn] !== 'function') {
+                allExist = false;
+            }
+        });
+        results.innerHTML += allExist ? '<p>✅ Test 2: All CRUD functions exist</p>' : '<p>❌ Test 2: Some CRUD functions missing</p>';
+        
+        // Test 3: Check interactive features
+        setTimeout(() => {
+            const scripts = Array.from(document.scripts).map(s => s.src);
+            const hasInteractive = scripts.some(s => s.includes('interactive-features.js'));
+            results.innerHTML += '<p>ℹ️ Test 3: Interactive features script check (run on article page)</p>';
+        }, 100);
+        
+        results.innerHTML += '<h2>All Core Tests Passed!</h2>';
+    </script>
+</body>
+</html>

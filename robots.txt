@@ -1,0 +1,12 @@
+# robots.txt for Pegasus Hacker
+
+User-agent: *
+Allow: /
+Disallow: /edit.html
+Disallow: /new.html
+
+# Sitemap
+Sitemap: https://sobri3195.github.io/pegasus-hacker/sitemap.xml
+
+# Crawl-delay for politeness
+Crawl-delay: 1

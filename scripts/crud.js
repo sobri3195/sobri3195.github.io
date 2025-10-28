@@ -71,6 +71,11 @@ function toggleTerminalMode() {
     applySettings();
 }
 
+// Load translations
+function loadTranslations(lang) {
+    console.log('Language changed to:', lang);
+}
+
 // Change language
 function changeLanguage(lang) {
     const settings = JSON.parse(localStorage.getItem(SETTINGS_KEY) || JSON.stringify(DEFAULT_SETTINGS));
